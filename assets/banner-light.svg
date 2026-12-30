@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="180" viewBox="0 0 840 180" role="img" aria-label="SUPER-HEXAGON-OVERDRIVE — Native 16:9/21:9/32:9 Ultrawide, 4K HiDPI, 240+ FPS, NVIDIA Reflex, HDR10 PQ">
+  <defs>
+    <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#f6f8fa" />
+    </linearGradient>
+    <radialGradient id="glow-light" cx="85%" cy="50%" r="32%">
+      <stop offset="0%" stop-color="#5a8f00" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#5a8f00" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="hex-accent-light" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#afb8c1" />
+      <stop offset="50%" stop-color="#6e7781" />
+      <stop offset="100%" stop-color="#5a8f00" />
+    </linearGradient>
+    <linearGradient id="core-fill-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.96" />
+      <stop offset="100%" stop-color="#f6f8fa" stop-opacity="0.98" />
+    </linearGradient>
+    <clipPath id="card-clip-light">
+      <rect x="1" y="1" width="838" height="178" rx="11.5" />
+    </clipPath>
+  </defs>
+
+  <!-- Card background -->
+  <rect x="0.5" y="0.5" width="839" height="179" rx="12" fill="url(#bg-light)" stroke="#d0d7de" stroke-width="1" />
+  <rect x="0.5" y="0.5" width="839" height="179" rx="12" fill="url(#glow-light)" />
+
+  <!-- Subtle left typography block (matching Encydence & G2NOTR-DLSS-OVERDRIVE) -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <circle cx="51" cy="52" r="3" fill="#5a8f00" />
+    <text x="63" y="56" fill="#59636e" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="2.2">SUPER HEXAGON · STEAM PC</text>
+    <text x="48" y="99" fill="#1f2328" font-size="28.5" font-weight="600" letter-spacing="-0.6">SUPER-HEXAGON-OVERDRIVE</text>
+    <text x="48" y="131" fill="#59636e" font-size="12.5" letter-spacing="0.15">16:9 · 21:9 · 32:9 Hor+  ·  4K HiDPI  ·  240–1000 FPS  ·  Reflex  ·  HDR10 PQ</text>
+  </g>
+
+  <!-- Minimalist Super Hexagon geometric motif (6-sector radial grid + approaching walls + core + player triangle) -->
+  <g clip-path="url(#card-clip-light)" fill="none" transform="translate(724, 90)">
+    <!-- Subtle 6-sector background spokes -->
+    <g stroke="#e6ebf1" stroke-width="0.9">
+      <line x1="-110" y1="0" x2="110" y2="0" />
+      <line x1="-55" y1="-95.26" x2="55" y2="95.26" />
+      <line x1="55" y1="-95.26" x2="-55" y2="95.26" />
+    </g>
+
+    <!-- Outer dashed ultrawide ring (r = 66) -->
+    <polygon points="66,0 33,57.16 -33,57.16 -66,0 -33,-57.16 33,-57.16"
+             stroke="#d0d7de" stroke-width="1" stroke-dasharray="3 3" opacity="0.9" />
+
+    <!-- Middle hexagonal track (r = 46) -->
+    <polygon points="46,0 23,39.84 -23,39.84 -46,0 -23,-39.84 23,-39.84"
+             stroke="#d0d7de" stroke-width="1" opacity="0.85" />
+
+    <!-- Incoming wall segments -->
+    <g stroke="url(#hex-accent-light)" stroke-width="3.2" stroke-linecap="square" stroke-linejoin="miter">
+      <polyline points="23,-39.84 46,0 23,39.84" />
+      <polyline points="-46,0 -23,-39.84" />
+      <polyline points="-33,57.16 33,57.16 66,0" opacity="0.55" />
+    </g>
+
+    <!-- Center core hexagon (r = 22) -->
+    <polygon points="22,0 11,19.05 -11,19.05 -22,0 -11,-19.05 11,-19.05"
+             fill="url(#core-fill-light)" stroke="#6e7781" stroke-width="1.35" />
+
+    <!-- Inner micro hexagon (r = 12) -->
+    <polygon points="12,0 6,10.39 -6,10.39 -12,0 -6,-10.39 6,-10.39"
+             stroke="#d0d7de" stroke-width="0.9" />
+
+    <!-- Orbiting player triangle + subtle Reflex/HDR glow halo -->
+    <circle cx="0" cy="-29.5" r="7.5" stroke="#5a8f00" stroke-width="1" opacity="0.28" />
+    <polygon points="0,-34.5 4.4,-26.5 -4.4,-26.5" fill="#5a8f00" />
+  </g>
+</svg>

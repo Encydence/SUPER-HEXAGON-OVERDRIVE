@@ -1,8 +1,20 @@
-# SUPER-HEXAGON-OVERDRIVE
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
+  <img alt="SUPER-HEXAGON-OVERDRIVE — Super Hexagon Steam PC" src="./assets/banner-dark.svg" width="100%" />
+</picture>
 
-A lightweight, native drop-in mod (`version.dll` proxy) for **Super Hexagon** (Steam PC FNA3D build) written in Rust (`i686-pc-windows-gnu`).
+<br />
 
-Brings true **16:9 / 21:9 / 32:9 Ultrawide (Hor+)**, **native 4K / HiDPI sharpness**, **240–1000 FPS with exact 60 Hz physics**, **NVIDIA Reflex Low Latency**, **native HDR10 PQ**, and a **native in-game Settings UI** using Super Hexagon's own font and geometric design.
+> **Native 16:9 / 21:9 / 32:9 Ultrawide (`Hor+`), true 4K / HiDPI sharpness, 240–1000 FPS with exact 60 Hz physics & symmetrical turning, NVIDIA Reflex Low Latency, Native Windows `HDR10 PQ`, and an authentic In-Game Settings Menu for *Super Hexagon* (Steam PC).**
+
+![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20(x86%20%2B%20x64)-0078D6?style=flat-square&logo=windows)
+![Display](https://img.shields.io/badge/Display-16%3A9%20%7C%2021%3A9%20%7C%2032%3A9%20Hor%2B%20%7C%204K%20HiDPI-00A8E8?style=flat-square)
+![NVIDIA](https://img.shields.io/badge/NVIDIA-Reflex%20(Off%20%7C%20On%20%7C%20On%2BBoost)-76B900?style=flat-square&logo=nvidia)
+![HDR](https://img.shields.io/badge/HDR-HDR10%20PQ%20Rec.2020%20(ST.2084)-FF8C00?style=flat-square)
+![FPS](https://img.shields.io/badge/FPS-60%E2%80%931000%20FPS%20%7C%20Exact%2060Hz%20Physics-8957E5?style=flat-square)
+![UI](https://img.shields.io/badge/Menu-Native%20In--Game%20Settings%20(F1)-6E7681?style=flat-square)
+![Steam](https://img.shields.io/badge/Steam-Windows%20%26%20Proton%20Compatible-1B2838?style=flat-square&logo=steam)
 
 ---
 
@@ -36,6 +48,10 @@ Brings true **16:9 / 21:9 / 32:9 Ultrawide (Hor+)**, **native 4K / HiDPI sharpne
   - Renders directly with Super Hexagon's own `data/fonts/bumpitup.ttf` font and 30° slanted trapezoid design.
   - Adds a matching **`F1 - SETTINGS`** corner badge in the top-left of the Main Menu (mirroring `ESC - QUIT`), and cleanly hides background HUD/text while Settings is open so only the classic rotating 3D background spins behind it.
   - Always hides the mouse cursor and confines it inside the game window while focused (automatically released on `Alt+Tab`).
+
+<p align="center">
+  <img src="./assets/settings-screenshot.jpg" alt="SUPER-HEXAGON-OVERDRIVE — Native In-Game Settings Menu (4K HDR10 PQ)" width="100%" />
+</p>
 
 ---
 
