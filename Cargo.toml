@@ -1,0 +1,35 @@
+[package]
+name = "super_hexagon_overdrive"
+version = "1.0.0"
+edition = "2021"
+description = "SUPER-HEXAGON-OVERDRIVE: Native 16:9/21:9/32:9 Ultrawide, 4K HiDPI, 240+ FPS, NVIDIA Reflex & HDR10 PQ Mod for Super Hexagon"
+license = "MIT"
+
+[lib]
+name = "version"
+crate-type = ["cdylib"]
+
+[dependencies]
+windows = { version = "0.58", features = [
+    "Win32_Foundation",
+    "Win32_System_LibraryLoader",
+    "Win32_System_Memory",
+    "Win32_System_SystemInformation",
+    "Win32_System_SystemServices",
+    "Win32_System_Environment",
+    "Win32_System_Diagnostics_Debug",
+    "Win32_UI_WindowsAndMessaging",
+    "Win32_Graphics_Gdi",
+    "Win32_Graphics_Direct3D",
+    "Win32_Graphics_Direct3D_Fxc",
+    "Win32_Graphics_Direct3D11",
+    "Win32_Graphics_Dxgi",
+    "Win32_Graphics_Dxgi_Common",
+] }
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
